@@ -1,0 +1,86 @@
+body{
+    background-color:white;
+}
+header{
+    background-color: rgb(162, 136, 240);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: medium;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.p{
+    background-color: blueviolet;
+    color: white;
+    height: 500px;
+    width: 400px;
+    margin-top: 30px;
+    margin-left: 10px;
+    border-radius: 25px;
+    text-align: center;
+    display: inline-block;
+}
+.button{
+    background-color: aqua;
+    padding: 10px;
+    text-align: center;
+    color: black;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 80px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    
+}
+.p1{
+    background-color: blueviolet;
+    color: white;
+    height: 500px;
+    width: 400px;
+    margin-top: 30px;
+    margin-left: 10px;
+    border-radius: 25px;
+    text-align: center;
+    display: inline-block;
+}
+.p2{
+    background-color: blueviolet;
+    color: white;
+    height: 500px;
+    width: 400px;
+    margin-top: 30px;
+    margin-left: 10px;
+    border-radius: 25px;
+    text-align: center;
+    display: inline-block;
+}
+h1{
+    margin-top: 20px;
+}
+.base{
+    display: flex;
+    margin-left: 20px;
+}
+.p:hover{
+    background-color: rgb(116, 116, 167);
+    color: black;
+}
+.p1:hover{
+    background-color: rgb(116, 116, 167);
+    color: black;
+}
+.p2:hover{
+    background-color: rgb(116, 116, 167);
+    color: black;
+}
+.button:hover{
+    background-color: pink;
+    color: white;
+}
+.img{
+    border-radius: 20px;
+    margin-top: 50px;
+}
